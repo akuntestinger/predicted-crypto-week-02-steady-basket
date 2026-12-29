@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+# Local bot state / private material: never commit
+state/
+*.state.json
+bot-state.json
+agent-private.json
+*private*.json
+.env
